@@ -1,4 +1,4 @@
-FROM quay.io/fedora/fedora-bootc:42
+FROM quay.io/fedora/fedora-bootc:43
 
 RUN dnf install -y --setopt=install_weak_deps=False \
   iwd \
